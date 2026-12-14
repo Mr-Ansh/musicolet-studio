@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.{png,jpg,jpeg,gif,webp,ico,icns,mp3,flac,wav,ogg,m4a,ttf,woff,woff2} binary
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
